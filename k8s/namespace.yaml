@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: prorag
+  labels:
+    app.kubernetes.io/name: prorag
+    app.kubernetes.io/part-of: prorag-platform

@@ -1,0 +1,68 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1111 >>
+stream
+BT
+/F1 16 Tf
+50 720 Td
+(Quantum Information Processing and Topological Superconductivity) Tj
+/F1 11 Tf
+0 -24 Td
+0 -18 Td
+(Quantum computers leverage quantum mechanical phenomena such as) Tj
+0 -18 Td
+(superposition and entanglement to perform complex computations) Tj
+0 -18 Td
+(exponentially faster than classical computers.) Tj
+0 -24 Td
+0 -18 Td
+(Superconducting qubits, trapped ions, and neutral atoms represent the) Tj
+0 -18 Td
+(leading hardware modalities. Superconducting circuits utilize Josephson) Tj
+0 -18 Td
+(junctions operating at dilution refrigerator temperatures near 15) Tj
+0 -18 Td
+(millikelvin.) Tj
+0 -24 Td
+0 -18 Td
+(Quantum error correction remains the primary engineering hurdle. Surface) Tj
+0 -18 Td
+(codes protect logical quantum information by distributing entangled) Tj
+0 -18 Td
+(physical data qubits and syndrome measurement ancillas.) Tj
+0 -24 Td
+0 -18 Td
+(When coupled with Retrieval-Augmented Generation (RAG) frameworks, quantum) Tj
+0 -18 Td
+(state simulation notes allow researchers to query experimental coherence) Tj
+0 -18 Td
+(times with exact verifiable citations.) Tj
+0 -24 Td
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001404 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1474
+%%EOF
